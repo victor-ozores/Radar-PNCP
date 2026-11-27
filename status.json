@@ -1,18 +1,18 @@
 {
-  "execucoes_ok": 42,
-  "execucoes_total": 42,
-  "gerado_em": "2026-11-26T17:44:18",
+  "execucoes_ok": 43,
+  "execucoes_total": 43,
+  "gerado_em": "2026-11-27T17:18:14",
   "taxa_sucesso_30d_pct": 100.0,
   "ultima_execucao": {
     "error_message": null,
     "error_type": null,
-    "finished_at": "2026-11-26 17:44:18",
+    "finished_at": "2026-11-27 17:18:14",
     "modo": "daily",
-    "run_id": "20261126T163731-51b19b",
-    "started_at": "2026-11-26 16:37:31",
+    "run_id": "20261127T162818-c18f5c",
+    "started_at": "2026-11-27 16:28:18",
     "status": "success",
     "trigger": "schedule"
   },
-  "ultima_execucao_ok_em": "2026-11-26T17:44:18",
-  "ultima_execucao_ok_run_id": "20261126T163731-51b19b"
+  "ultima_execucao_ok_em": "2026-11-27T17:18:14",
+  "ultima_execucao_ok_run_id": "20261127T162818-c18f5c"
 }
