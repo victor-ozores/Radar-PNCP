@@ -1,6 +1,6 @@
 {
-  "color": "brightgreen",
+  "color": "red",
   "label": "última execução",
-  "message": "13/12 23:04 BRT",
+  "message": "falhou (último ok 13/12 23:04 BRT)",
   "schemaVersion": 1
 }
