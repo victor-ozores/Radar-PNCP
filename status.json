@@ -1,15 +1,15 @@
 {
   "execucoes_ok": 63,
   "execucoes_total": 65,
-  "gerado_em": "2026-12-20T12:51:26",
-  "taxa_sucesso_30d_pct": 93.3,
+  "gerado_em": "2026-12-20T22:43:58",
+  "taxa_sucesso_30d_pct": 93.1,
   "ultima_execucao": {
     "error_message": null,
     "error_type": null,
-    "finished_at": "2026-12-20 12:51:26",
-    "modo": "daily",
-    "run_id": "20261220T124135-7496bf",
-    "started_at": "2026-12-20 12:41:35",
+    "finished_at": "2026-12-20 22:43:58",
+    "modo": "reconcile",
+    "run_id": "20261220T223455-290585",
+    "started_at": "2026-12-20 22:34:55",
     "status": "success",
     "trigger": "schedule"
   },
